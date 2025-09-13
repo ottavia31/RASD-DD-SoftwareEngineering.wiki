@@ -1,0 +1,7 @@
+The project consists of two main phases: the Requirements Analysis and Specification Document (RASD) and the Design Document (DD) for a web application that connects students and companies for internship opportunities.
+
+RASD: It defines the scope and purpose of the system, the main goals (e.g., students sharing CVs, companies posting internship offers, mutual recommendations, and contact requests), and the key requirements (such as browsing offers, applying before deadlines, and avoiding overlapping internships). It also models the interaction between the real world and the system (CV creation, offers, registration, notifications, and recommendations).
+
+DD: It translates the requirements into a technical design, structured around a three-tier architecture (client, application, and data tiers) combined with a microservices approach. The design specifies the components (e.g., Authentication, Account, Notification, CV, Internship, Recommendation Managers) and the deployment view. The implementation follows a modular and incremental strategy, with systematic testing at unit, integration, system, and performance levels, using tools like Jest, Postman, Selenium, and JMeter.
+
+Overall, the system ensures a structured and reliable selection process for internships, balancing user interaction with robust backend services and automated testing for quality assurance.
